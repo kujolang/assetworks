@@ -5,12 +5,12 @@ on:
       assetworks_tag:
         description: Published AssetWorks tag
         required: true
-        default: v0.3.0
+        default: v0.4.0
         type: string
       kujo_tag:
         description: Published Kujo tag
         required: true
-        default: v1.5.0
+        default: v1.11.0
         type: string
 permissions:
   contents: read

@@ -1,13 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 - 2026-12-23
 
+- Verify compatibility with Kujo 1.11.0 and run CI against the checksum-verified release.
 - Added explicit restartable backup/migration with exact-byte conflict checks, progress receipts and no-delete quarantine.
 - Added operator recovery drills and interruption coverage before atomic restore publication.
 - Added a bounded native SRT/WebVTT conversion and transcript extraction adapter.
 - Added weekly codec/recovery rehearsals, installed-package SPDX evidence, skewed-state measurement and trust-freshness guidance.
-
-## Unreleased
 
 ## 0.3.0 - 2026-09-22
 

@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 env:
-  KUJO_COMMIT: a0d433e9aba27208a59927519c529d10f1f87f06
+  KUJO_COMMIT: 82c79a67849d8b8c1ddf6998df3a64dea2c7aadc
 jobs:
   full-suite-matrix:
     strategy:
@@ -87,20 +87,25 @@ jobs:
         with:
           path: .runtime/kujo/target
           key: runtime-${{ runner.os }}-${{ runner.arch }}-${{ env.KUJO_COMMIT }}
+      - name: Install checksum-verified Kujo
+        id: runtime
+        uses: kujolang/kujo/.github/actions/setup-kujo@82c79a67849d8b8c1ddf6998df3a64dea2c7aadc
+        with:
+          version: v1.11.0
       - shell: bash
         env:
           ASSETWORKS_REQUIRE_ADAPTER_TESTS: "1"
-          KUJO_BIN: ${{ github.workspace }}/.runtime/kujo/target/release/kujo
+          KUJO_BIN: ${{ steps.runtime.outputs.kujo-path }}
         run: bash scripts/validate.sh
       - name: Measure large files and mixed/corrupt state
         env:
-          KUJO_BIN: ${{ github.workspace }}/.runtime/kujo/target/release/kujo
+          KUJO_BIN: ${{ steps.runtime.outputs.kujo-path }}
         if: runner.os == 'Linux'
         shell: bash
         run: |
           for size in 68157440 1073741824 4294967296; do
-            .runtime/kujo/target/release/kujo run scripts/streaming_benchmark.kujo -- "$size"
-            .runtime/kujo/target/release/kujo run scripts/copy_benchmark.kujo -- "$size"
+            kujo run scripts/streaming_benchmark.kujo -- "$size"
+            kujo run scripts/copy_benchmark.kujo -- "$size"
           done
           for count in 1000 10000 100000; do
             bash scripts/scale_benchmark.sh "$count"
@@ -114,4 +119,4 @@ jobs:
           export DOCKER_BIN="$(command -v docker)"
           export ASSETWORKS_DOCKER_HOST=unix:///var/run/docker.sock
           export ASSETWORKS_CONTAINER_IMAGE="$(docker image inspect assetworks-ci:local --format '{{.Id}}')"
-          .runtime/kujo/target/release/kujo run tests/isolation_test.kujo
+          kujo run tests/isolation_test.kujo

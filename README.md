@@ -1,6 +1,6 @@
 # AssetWorks
 
-[![Version](https://img.shields.io/badge/version-0.3.0-black)](VERSION)
+[![Version](https://img.shields.io/badge/version-0.4.0-black)](VERSION)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![built with Kujo](https://img.shields.io/badge/built%20with-Kujo-white.svg)](https://github.com/kujolang/kujo)
 [![CI](https://github.com/kujolang/assetworks/actions/workflows/validate.yml/badge.svg)](https://github.com/kujolang/assetworks/actions/workflows/validate.yml)
@@ -17,26 +17,26 @@ Optional [RSA public-key signatures or shared-key HMAC authentication](docs/AUTH
 
 [Sharded collections and migration](docs/STORAGE_LAYOUT.md) support larger local state without a mutable index. [Backup and restore](docs/BACKUP_RESTORE.md) preserve immutable signatures and referenced media across loss of the original volume.
 
-Development `main` also includes [resumable backup/migration and recovery drills](docs/MAINTENANCE.md), [offline SRT/WebVTT conversion and transcript extraction](docs/ACCESSIBILITY_ADAPTER.md), and a [weekly codec/recovery rehearsal](docs/CODEC_UPDATES.md). These additions are not in the existing v0.3.0 archive; use a verified `main` checkout for them. [Trust-distribution evaluation](docs/TRUST_DISTRIBUTION_REVIEW.md) documents the remaining freshness boundary.
+AssetWorks 0.4.0 includes [resumable backup/migration and recovery drills](docs/MAINTENANCE.md), [offline SRT/WebVTT conversion and transcript extraction](docs/ACCESSIBILITY_ADAPTER.md), and a [weekly codec/recovery rehearsal](docs/CODEC_UPDATES.md). [Trust-distribution evaluation](docs/TRUST_DISTRIBUTION_REVIEW.md) documents the remaining freshness boundary.
 
 See the [current work record](docs/NEXT_WORK_2026-09-23.md), [round-two review and next-session worklist](docs/REVIEW_FOLLOWUP_2026-09-22_ROUND_2.md) and [implementation/release acceptance checklist](docs/NEXT_SESSION_IMPLEMENTATION.md). The [blocker follow-up](docs/REVIEW_FOLLOWUP_2026-09-22.md), [September review](docs/REVIEW_2026-09-22.md), [previous review](docs/PRODUCTION_READINESS_REVIEW.md) and [August checklist](docs/NEXT_SESSION.md) preserve earlier evidence.
 
 ## Quick install
 
-AssetWorks 0.3.0 requires **Kujo 1.5.0**. Download the matching native archive and checksum from [Kujo's release](https://github.com/kujolang/kujo/releases/tag/v1.5.0), verify the checksum, and extract the executable. Releases cover Linux and macOS on x64/ARM64, and Windows x64. On Windows, use Git Bash for the launcher and include `.exe` in `KUJO_BIN`.
+AssetWorks 0.4.0 is tested with **Kujo 1.11.0**. Download the matching native archive and checksum from [Kujo's release](https://github.com/kujolang/kujo/releases/tag/v1.11.0), verify the checksum, and extract the executable. Releases cover Linux and macOS on x64/ARM64, and Windows x64. On Windows, use Git Bash for the launcher and include `.exe` in `KUJO_BIN`.
 
 ```bash
 export KUJO_BIN="/absolute/path/to/kujo"
-git clone --branch v0.3.0 --depth 1 https://github.com/kujolang/assetworks.git
+git clone --branch v0.4.0 --depth 1 https://github.com/kujolang/assetworks.git
 cd assetworks
 export PATH="$PWD/bin:$PATH"
 assetworks --version --json
 assetworks doctor --json
 ```
 
-A checksummed, self-contained source archive is also available from [AssetWorks 0.3.0](https://github.com/kujolang/assetworks/releases/tag/v0.3.0). The launcher preserves your working directory and loads its own modules. FFmpeg/FFprobe are optional dependencies for [media conversion](docs/ADAPTERS.md); planning and evidence workflows run without them.
+A checksummed, self-contained source archive is also available from [AssetWorks 0.4.0](https://github.com/kujolang/assetworks/releases/tag/v0.4.0). The launcher preserves your working directory and loads its own modules. FFmpeg/FFprobe are optional dependencies for [media conversion](docs/ADAPTERS.md); planning and evidence workflows run without them.
 
-To build Kujo from source instead, follow its [platform build prerequisites](https://github.com/kujolang/kujo/blob/v1.5.0/README.md#build-and-test-from-source) and use the release's immutable source revision:
+To build Kujo from source instead, follow its [platform build prerequisites](https://github.com/kujolang/kujo/blob/v1.11.0/README.md#build-and-test-from-source) and use the release's immutable source revision:
 
 ```bash
 git clone https://github.com/kujolang/kujo.git assetworks-runtime
