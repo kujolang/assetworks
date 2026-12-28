@@ -1,0 +1,17 @@
+Catch the wrong image before your agent publishes it.
+
+Same filename. Same size. Completely different artwork.
+
+With AssetWorks, your agent records the original file.
+
+The manifest stores its checksum and who recorded it.
+
+Now someone swaps the square for a circle.
+
+Your agent runs one local check.
+
+The checksum changed. The agent holds the release.
+
+Restore the square, run the check again, and it passes.
+
+AssetWorks. Built with Kujo.

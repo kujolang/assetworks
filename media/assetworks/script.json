@@ -1,0 +1,58 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 7,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.08,
+      "end": 3.54,
+      "text": "Catch the wrong image before your agent publishes it."
+    },
+    {
+      "start": 3.62,
+      "end": 7.98,
+      "text": "Same filename. Same size. Completely different artwork."
+    },
+    {
+      "start": 8.08,
+      "end": 11.98,
+      "text": "With AssetWorks, your agent records the original file."
+    },
+    {
+      "start": 12.08,
+      "end": 15.98,
+      "text": "The manifest stores its checksum and who recorded it."
+    },
+    {
+      "start": 16.08,
+      "end": 19.98,
+      "text": "Now someone swaps the square for a circle."
+    },
+    {
+      "start": 20.08,
+      "end": 23.98,
+      "text": "Your agent runs one local check."
+    },
+    {
+      "start": 24.08,
+      "end": 27.98,
+      "text": "The checksum changed. The agent holds the release."
+    },
+    {
+      "start": 28.08,
+      "end": 31.98,
+      "text": "Restore the square, run the check again, and it passes."
+    },
+    {
+      "start": 32.08,
+      "end": 35.98,
+      "text": "AssetWorks. Built with Kujo."
+    }
+  ]
+}

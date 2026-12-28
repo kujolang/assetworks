@@ -1,0 +1,41 @@
+1
+00:00:00,080 --> 00:00:03,086
+Catch the wrong image before
+your agent publishes it.
+
+2
+00:00:03,620 --> 00:00:07,932
+Same filename. Same size.
+Completely different artwork.
+
+3
+00:00:08,080 --> 00:00:11,521
+With AssetWorks, your agent
+records the original file.
+
+4
+00:00:12,080 --> 00:00:15,517
+The manifest stores its
+checksum and who recorded it.
+
+5
+00:00:16,080 --> 00:00:18,843
+Now someone swaps the square for a circle.
+
+6
+00:00:20,080 --> 00:00:22,343
+Your agent runs one local check.
+
+7
+00:00:24,080 --> 00:00:27,372
+The checksum changed.
+The agent holds the release.
+
+8
+00:00:28,080 --> 00:00:31,857
+Restore the square, run the
+check again, and it passes.
+
+9
+00:00:32,080 --> 00:00:34,580
+AssetWorks. Built with Kujo.

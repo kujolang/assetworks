@@ -1,0 +1,103 @@
+{
+  "actor": "agent",
+  "id": "manifest-cover",
+  "sha256": "b855da52272416bb2a0b68cae7d8d55a3337689a6c206adcc9f360329f6e15e5",
+  "runs": [
+    {
+      "shape": "square",
+      "bytes": 256,
+      "sha256": "b855da52272416bb2a0b68cae7d8d55a3337689a6c206adcc9f360329f6e15e5",
+      "status": 0,
+      "response": {
+        "contract_version": "1.0.0",
+        "data": {
+          "checked": 1,
+          "history_checked": 1,
+          "history_warnings": [],
+          "invalid": [],
+          "next_after": "file:manifest-cover.json",
+          "next_history_after": "file:02fcec7d8a25cf96883511efdfd13481.json",
+          "next_transaction_after": "file:manifest-cover.json",
+          "page_valid": true,
+          "scope": "page",
+          "started_from_origin": true,
+          "storage_warnings": [],
+          "transaction_warnings": [],
+          "truncated": false,
+          "valid": true
+        },
+        "error": null,
+        "error_code": null,
+        "ok": true,
+        "tool_version": "0.4.0"
+      },
+      "decision": "READY"
+    },
+    {
+      "shape": "circle",
+      "bytes": 256,
+      "sha256": "d1271b54a91b24ef520add8c63807c068514fc50e1ca510eaa8e6784a5a968e0",
+      "status": 1,
+      "response": {
+        "contract_version": "1.0.0",
+        "data": {
+          "checked": 1,
+          "history_checked": 1,
+          "history_warnings": [],
+          "invalid": [
+            {
+              "code": "checksum_drift",
+              "error": "bound artifact checksum drift detected",
+              "id": "manifest-cover"
+            }
+          ],
+          "next_after": "file:manifest-cover.json",
+          "next_history_after": "file:02fcec7d8a25cf96883511efdfd13481.json",
+          "next_transaction_after": "file:manifest-cover.json",
+          "page_valid": false,
+          "scope": "page",
+          "started_from_origin": true,
+          "storage_warnings": [],
+          "transaction_warnings": [],
+          "truncated": false,
+          "valid": false
+        },
+        "error": "one or more records failed validation",
+        "error_code": "validation_failed",
+        "ok": false,
+        "tool_version": "0.4.0"
+      },
+      "decision": "HOLD"
+    },
+    {
+      "shape": "square",
+      "bytes": 256,
+      "sha256": "b855da52272416bb2a0b68cae7d8d55a3337689a6c206adcc9f360329f6e15e5",
+      "status": 0,
+      "response": {
+        "contract_version": "1.0.0",
+        "data": {
+          "checked": 1,
+          "history_checked": 1,
+          "history_warnings": [],
+          "invalid": [],
+          "next_after": "file:manifest-cover.json",
+          "next_history_after": "file:02fcec7d8a25cf96883511efdfd13481.json",
+          "next_transaction_after": "file:manifest-cover.json",
+          "page_valid": true,
+          "scope": "page",
+          "started_from_origin": true,
+          "storage_warnings": [],
+          "transaction_warnings": [],
+          "truncated": false,
+          "valid": true
+        },
+        "error": null,
+        "error_code": null,
+        "ok": true,
+        "tool_version": "0.4.0"
+      },
+      "decision": "READY"
+    }
+  ]
+}
